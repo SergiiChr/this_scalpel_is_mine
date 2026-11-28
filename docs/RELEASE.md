@@ -32,7 +32,7 @@ The key frames a release review accepts reach `main` with the next release.
    [review-key-frames](../.agents/skills/review-key-frames/SKILL.md) and commit the accepted ones with the change.
    Changed and new ones are the evidence for the handoff. Removed key frames go at release.
 6. Run the `self-review` skill, then rerun the checks above for what it changed.
-7. Push the branch and give the owner a PR title, a description (see [PR description](../AGENTS.md#pr-description)) and
+7. Push the branch and give the owner a PR title, a description in the shared format and
    the compare link to `develop`. The owner opens the PR.
 8. Hand over a summary of the change and its evidence, with the self-review summary and, for a visual change, the
    reviewed sheets, and ask for the merge decision.
